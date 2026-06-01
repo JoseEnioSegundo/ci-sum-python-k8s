@@ -9,3 +9,5 @@ images:
   - name: josesegundo/ci-sum-python
     newName: josesegundo/ci-sum-python
     newTag: latest
+
+###sh
