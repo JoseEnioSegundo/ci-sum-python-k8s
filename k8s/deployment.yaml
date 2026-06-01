@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: soma-api
+  namespace: soma-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: soma-api
+  template:
+    metadata:
+      labels:
+        app: soma-api
+    spec:
+      containers:
+        - name: soma-api
+          image: josesegundo/ci-sum-python
+          ports:
+            - containerPort: 8000
